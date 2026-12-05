@@ -1,1 +1,1 @@
-# Xiaomi18duo
+# Duo Allstyle
